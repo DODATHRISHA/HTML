@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Overlapping Images</title>
+<style>
+.container {
+    position: relative;
+    width: 400px;
+    height: 300px;
+}
+
+.photo1 {
+    position: absolute;
+    width: 250px;
+    height: 200px;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.photo2 {
+    position: absolute;
+    width: 250px;
+    height: 200px;
+    top: 30px;
+    left: 30px;
+    z-index: 2;
+}
+
+.photo3 {
+    position: absolute;
+    width: 250px;
+    height: 200px;
+    top: 60px;
+    left: 60px;
+    z-index: 3;
+}
+
+.photo1:hover {
+    z-index: 10;
+}
+
+.photo2:hover {
+    z-index: 10;
+}
+
+.photo3:hover {
+    z-index: 10;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+    <img src="./s.jpg" class="photo1">
+    <img src="./s.jpg" class="photo2">
+    <img src="./s.jpg" class="photo3">
+
+</div>
+
+</body>
+</html>
+
